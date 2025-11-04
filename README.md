@@ -1,2 +1,13 @@
 # Projects
 This repo has projects for practise
+
+https://github.com/open-telemetry/opentelemetry-demo
+https://github.com/backstage/demo
+https://github.com/spring-projects/spring-petclinic
+https://istio.io/latest/docs/examples/bookinfo/
+http://github.com/dockersamples/example-voting-app
+https://github.com/fluxcd/flux2-kustomize-helm-example
+https://github.com/redis-developer/basic-redis-chat-app-demo-python
+https://github.com/dasniko/keycloak-bookshop-demo
+https://github.com/sysdiglabs/security-playground
+https://github.com/CircleCI-Public/circleci-demo-javascript-react-app
